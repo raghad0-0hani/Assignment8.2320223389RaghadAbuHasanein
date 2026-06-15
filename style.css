@@ -1,0 +1,128 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #12141c;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.wrapper {
+    background-color: #1a1b2f;
+    width: 380px;
+    padding: 30px 20px;
+    border-radius: 25px;
+    box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.5);
+    border: 1px solid #25273c;
+}
+
+
+.calc-title {
+    color: #ff9f1c;
+    text-align: center;
+    font-size: 1rem;
+    letter-spacing: 2px;
+    margin-top: 0;
+    margin-bottom: 25px;
+    font-weight: 600;
+}
+
+
+.screen {
+    background-color: #0d0e15;
+    color: #ffffff;
+    font-size: 3rem;
+    font-weight: bold;
+    text-align: right;
+    padding: 25px 20px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+    border: 1px solid #25273c;
+    overflow: hidden;
+}
+
+.calc-button-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+
+
+.calc-button {
+    background-color: #262842;
+    color: #ffffff;
+    font-size: 1.4rem;
+    font-weight: 600;
+    border: none;
+    border-radius: 12px;
+    flex: 1;
+    margin: 0 7px;
+    height: 65px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.calc-button:hover {
+    background-color: #323557;
+    transform: translateY(-3px);
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.4);
+}
+
+.calc-button:active {
+    transform: translateY(1px);
+    box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+
+.btn-op {
+    background-color: #3a322d;
+    color: #ff9f1c;
+}
+
+.btn-op:hover {
+    background-color: #4a3f39;
+    transform: translateY(-3px);
+    box-shadow: 0px 5px 15px rgba(255, 159, 28, 0.2);
+}
+
+.btn-clear:hover,
+.btn-back:hover {
+    background-color: #442b36;
+    transform: translateY(-3px);
+    box-shadow: 0px 5px 15px rgba(231, 76, 60, 0.2);
+}
+
+
+.btn-clear,
+.btn-back {
+    background-color: #34222a;
+    color: #e74c3c;
+}
+
+.btn-clear:hover,
+.btn-back:hover {
+    background-color: #442b36;
+}
+
+
+.btn-zero {
+    flex: 2.15;
+}
+
+
+.btn-equal {
+    background-color: #ffc107;
+    color: #000000;
+    font-size: 1.8rem;
+    font-weight: bold;
+    margin: 0;
+    border-radius: 15px;
+}
+
+.btn-equal:hover {
+    background-color: #e0a800;
+    transform: translateY(-3px);
+    box-shadow: 0px 8px 20px rgba(255, 193, 7, 0.3);
+}
